@@ -1,4 +1,4 @@
-# Progressive Visual Servoing via Geometry-Guided Intermediate Goal Generation for Large Pose Alignment !
+# Progressive Visual Servoing via Geometry-Guided Intermediate Goal Generation for Large Pose Alignment
 
 Code for paper Progressive Visual Servoing via Geometry-Guided Intermediate Goal Generation for Large Pose Alignment![img.png](img.png) 
 
