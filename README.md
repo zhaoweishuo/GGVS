@@ -1,9 +1,5 @@
-# Progressive Visual Servoing via Geometry-Guided Intermediate Goal Generation for Large Pose Alignment
+# Progressive Visual Servoing via Geometry-Guided Intermediate Goal Generation under Large Initial Pose Deviations
 
-Code for paper Progressive Visual Servoing via Geometry-Guided Intermediate Goal Generation for Large Pose Alignment![img.png](img.png) 
+GGVS generates an intermediate goal image from the current and desired views, estimates the relative camera pose to the selected reference, and switches to the desired image once the average-hash similarity reaches 0.6.
 
-
-## Environment
-Python 3.9, PyTorch 2.3.0, cuda 12.7, CoppeliaSim 4.7.0
-
-## Others
+![GGVS architecture](img.png)
